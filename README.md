@@ -1,0 +1,1 @@
+A simple Photon Fusion project where each player gets 5 units they can individually control. The movement of the units is synced over the network through the [Networked] property, but the commands issued to move the units are only processed by the host, sent to the host through an RPC.
